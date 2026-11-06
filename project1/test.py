@@ -1,26 +1,40 @@
 from math import *
 
 # * This is a simple program to demonstrate string manipulation and user input in Python.
-before = input("enter the word:")
+before = input("enter the word:") #* الحصول على نص من المستخدم
+print(f"Line length:{before.__len__()}")  # * حساب طول النص
 print(f"After:{before.upper()}")  # * تحويل الحروف إلى حروف كبيرة
 print(f"After:{before.lower()}")  # * تحويل الحروف إلي حروف صغيرة
-print(f"After:{before.capitalize()}")  # * تحويل الحرف الأول إلى حرف كبير
-print(f"After:{before.title()}")  # * تحويل الحرف الأول من كل كلمة إلى حرف كبير
-print(f"After:{before.split()}")  # * تقسيم النص إلى قائمة من الكلمات
+print(f"After:{before.strip()}")  #* إزالة المسافات من أطراف النص
 print(f"After:{before.replace("", "")}")  # * استبدال كلمة معينة بكلمة أخرى
-print(f"index:{before.index("h")}")  # * العثور على موقع حرف معين في النص
-print(f"Line length:{before.__len__()}")  # * حساب طول النص
+print(f"After:{before.find("")}")   # * العثور على موقع حرف معين في النص
+print(f"index:{before.index("")}")  # * العثور على موقع حرف معين في النص
+print(f"After:{before.count("")}")  # * عداد ظهور حرف معين في النص
+print(f"After:{before.capitalize()}")  # * تحويل الحرف الأول إلى حرف كبير
+print(f"After:{before.title()}")  # * تحويل الحرف الأول من كل كلمةإلى حرف كبير
+print(f"After:{before.startswith("")}")# * التحقق مما إذا كان النص يبدأ بحرف معين
+print(f"After:{before.endswith("")}")  # * التحقق مما إذا كان النص ينتهي بحرف معين
+print(f"After:{before.split()}")  # * تقسيم النص إلى قائمة من الكلمات
 
-# ?The program demonstrates the use built-in functions in Python for mathematical operations.
+# ?The program demonstrates the use built-in functions in Python .
 x = 10.4
 print("x =", x, ", type =", type(x))  # ? طباعة المتغير ونوعه
 
+print(abs(-5))  # ? (الايجابيه)الحصول على القيمة المطلقة
+print(pow(2, 3))  # ? رفع العدد إلى قوة معينة
 print(round(10.4))  # ? تقريب الرقم إلى أقرب عدد صحيح
 print(ceil(20.1))  # ? تقريب الرقم إلى الأعلى
-print(pow(2, 3))  # ? رفع العدد إلى قوة معينة
-print(abs(-5))  # ? (الايجابيه)الحصول على القيمة المطلقة
+print(floor(10.4))  # ? تقريب الرقم إلى الأسفل
+print(factorial(5))  # ? الحصول على المضروب التراكمي للعدد
+print(sin(0))  # ? الحصول على جيب الزاوية
+print(cos(0))  # ? الحصول على جيب تمام الزاوية
+print(tan(0))  # ? الحصول على جيب تمام الزاوية
+print(log(10))  # ? الحصول على اللوغاريتم الطبيعي للعدد
+print(log10(100))  # ? الحصول على اللوغاريتم العشري للعدد
 print(max(9, 5, 3))  # ? الحصول على أكبر قيمة
 print(min(3, 5, 7))  # ? الحصول على أصغر قيمة
+print(divmod(10, 3))  # ? الحصول على ناتج القسمة وباقي القسمة
+print(sqrt(16))  # ? الحصول على الجذر التربيعي للعدد
 
 name = input("what is your name: ")  # ? الحصول على اسم المستخدم من خلال الإدخال
 while True:  # ? حلقة لا نهائية حتى يتم إدخال رقم صحيح
@@ -109,41 +123,6 @@ print(x.intersection(y))  # * العناصر المشتركة بين المجم�
 x.remove(4)  # * حذف عنصر معين
 y.discard(7)  # * حذف عنصر معين بدون رفع خطأ إذا لم يكن موجودًا
 print(x)
-
-
-# ? The program demonstrates how to define and call functions in Python.
-def greet():  # ?user-defined function.
-  print("hello world")
-
-greet()
-
-
-def hello(name):  # ?function with parameter.
-  print("hello " + name)
-
-
-hello(input("what's your name : "))
-
-num1 = float(input("what's your number1: "))
-num2 = float(input("what's your number2: "))
-
-
-def sam(num1, num2):  # ?function with return value.
-  return num1 + num2
-print(sam(num1, num2))
-
-def calcdays(age):  # ?function with return value.
-  return "your age is: " + str(age * 365) + " days"
-
-
-
-print(sam(num1, num2))
-
-
-def calcdays(age):  # ?function with return value.
-  return "your age is: " + str(age * 365) + " days"
-# print(calcdays(25))
-print(calcdays(int(input("what,s your age: "))))
 
 #! The program demonstrates how to use Conditional sentences in Python.
 egyption = input("are you egyption?: ").lower()
@@ -235,6 +214,41 @@ elif num < 0:
   print("negative")
 else:
   print("zero")
+
+# ? The program demonstrates how to define and call functions in Python.
+def greet():  # ?user-defined function.
+  print("hello world")
+
+greet()
+
+
+def hello(name):  # ?function with parameter.
+  print("hello " + name)
+
+
+hello(input("what's your name : "))
+
+num1 = float(input("what's your number1: "))
+num2 = float(input("what's your number2: "))
+
+
+def sam(num1, num2):  # ?function with return value.
+  return num1 + num2
+print(sam(num1, num2))
+
+def calcdays(age):  # ?function with return value.
+  return "your age is: " + str(age * 365) + " days"
+
+
+
+print(sam(num1, num2))
+
+
+def calcdays(age):  # ?function with return value.
+  return "your age is: " + str(age * 365) + " days"
+# print(calcdays(25))
+print(calcdays(int(input("what,s your age: "))))
+
 
 # * The program demonstrates how to define and use classes in Python.
 class Person:

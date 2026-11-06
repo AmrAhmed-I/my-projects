@@ -1,5 +1,6 @@
 {
-  "python-envs.defaultEnvManager": "ms-python.python:system",
+    "livePreview.defaultPreviewPath": "/project1/frontend/index.html",
+     "python-envs.defaultEnvManager": "ms-python.python:system",
   "better-comments.tags": [
   {
     "tag": "!",
@@ -54,4 +55,4 @@
   "C_Cpp.vcFormat.space.beforeFunctionOpenParenthesis": "insert",
   "editor.detectIndentation": true,
   "todo-tree.ripgrep.ripgrep": "C:\\Users\\H\\rg.exe"
-} 
+}
