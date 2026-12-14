@@ -291,3 +291,7 @@ class Circle:
 
 c = Circle(5)
 print(c.area()) # طباعة مساحة الدائرة ذات نصف قطر 5
+
+def total(a,b = 3) :
+    return a * b + 1
+print(total(2) + total(2,1))
